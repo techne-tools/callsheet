@@ -57,7 +57,7 @@ jobs:
         run: npm ci
 
       - name: Build + bundle
-        uses: tauri-apps/tauri-action@v0.5.25
+        uses: tauri-apps/tauri-action@v1.0.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
